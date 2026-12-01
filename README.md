@@ -145,7 +145,7 @@ clm:
 
 ### Custom Paths
 
-Update paths in `configuration.yml` as needed:
+Update paths in `configuration.yml` as needed. Any key you leave out keeps its default, so you only need to list the ones you change:
 
 ```yaml
 paths:
